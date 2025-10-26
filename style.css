@@ -1,0 +1,654 @@
+/* === Базові стилі === */
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(135deg, #0D0D2B, #0D0D2B);
+  color: #fff;
+}
+
+/* === Навігація === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 90px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.menu li a,
+.auth a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.auth a {
+  margin-left: 20px;
+}
+
+.register-btn {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 2px solid #3671E9;
+  border-radius: 25px;
+  background: #3671E9;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: transparent;
+  color: #3671E9;
+}
+
+/* === Hero === */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 60px;
+  flex-wrap: wrap;
+  gap: 450px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.discount {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid #1B1B3A;
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  box-shadow: inset 2px #1B1B3A;
+  background-color: #1B1B3A;
+  gap: 15px;
+}
+
+.discount .save {
+  background: #fff;
+  color: #0D0D2B;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #ccc;
+  font-weight: 400;
+}
+
+.try-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: 2px solid #3671E9;
+  border-radius: 50px;
+  background: #3671E9;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+  gap: 30px;
+}
+
+.arrow-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: #fff;
+  color: #3671E9;
+  font-weight: 700;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.try-btn:hover {
+  background: #fff;
+  color: #3671E9;
+}
+
+.try-btn:hover .arrow-circle {
+  background: #3671E9;
+  color: #fff;
+}
+
+.hero-img img {
+  width: 604px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+/* === Адаптивність === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .auth {
+    margin-top: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-img img {
+    width: 80%;
+  }
+
+  .why-choose .container,
+  .invest-smart .container,
+  .detailed-statistics .detailed-container,
+  .grow-profit .detailed-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .why-right,
+  .invest-left,
+  .details-right,
+  .grow-left {
+    text-align: center;
+  }
+}
+
+/* === Accessibility === */
+a:focus,
+button:focus,
+input:focus,
+select:focus {
+  outline: 2px solid #3671E9;
+  outline-offset: 2px;
+}
+
+/* === Контейнер === */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+/* === Statistics === */
+.statistics {
+  background-color: #0D0D2B;
+  color: #fff;
+}
+
+.statistics .container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-box img {
+  width: 70px;
+  height: 70px;
+}
+
+.stat-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-text h2 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.stat-text p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* === Calculator === */
+.calculator {
+  text-align: center;
+  padding: 60px 20px;
+  background: #0d0d2b;
+  color: white;
+}
+
+.calculator h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.calculator p {
+  margin: 5px 0;
+  color: #aaa;
+}
+
+/* Білий блок */
+.calc-block {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 30px auto;
+  max-width: 700px;
+  min-height: 250px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+
+/* Верхній рядок */
+.calc-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.calc-row input,
+.calc-row select {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 8px 10px;
+  font-size: 16px;
+  flex: 1;
+  outline: none;
+}
+
+.calc-row select {
+  flex: 0 0 150px;
+}
+
+.calc-row input:focus,
+.calc-row select:focus {
+  border-bottom-color: #3671e9;
+}
+
+/* Кнопка */
+.calc-btn {
+  background: #3671e9;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.calc-btn:hover {
+  background: #2656c7;
+}
+
+/* Результат */
+.calc-result {
+  margin-top: 70px;
+}
+
+.calc-result .small-text {
+  color: #3671E9;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.calc-result h3 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.calc-result h3 span {
+  color: #3671e9;
+}
+
+.calc-result .note {
+  font-size: 14px;
+  color: #444;
+}
+
+/* === Trade Securely === */
+.trade-securely {
+  background-color: #0D0D2B;
+  color: #fff;
+}
+
+.trade-securely h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* === Cryptocurrency Blocks === */
+.crypto-blocks {
+  background-color: #fff;
+  color: #1B1B3A;
+}
+
+.crypto-blocks .container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.crypto-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.bitcoin-card {
+  background: #2B076E;
+  color: #fff;
+}
+
+.crypto-logo {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #3671E9;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  color: #3671E9;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+/* === Invest Smart === */
+.invest-smart {
+  background-color: #2B076E;
+  color: #fff;
+}
+
+.invest-smart .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.market-center {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.invest-left {
+  flex: 1 1 400px;
+  text-align: left;
+}
+
+.invest-left h2,
+.invest-left p {
+  color: #fff;
+}
+
+.invest-right {
+  flex: 1 1 400px;
+}
+
+.invest-right img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+/* === Detailed Statistics === */
+.detailed-statistics {
+  background-color: #2B076E;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.detailed-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.details-left {
+  flex: 1 1 400px;
+}
+
+.details-left img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+.details-right {
+  flex: 1 1 400px;
+  text-align: left;
+}
+
+.details-right h2,
+.details-right p {
+  color: #fff;
+}
+
+.details-right h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.details-right p {
+  font-size: 16px;
+}
+
+/* === Grow Your Profit === */
+.grow-profit {
+  background-color: #2B076E;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.grow-profit .detailed-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.grow-left {
+  flex: 1 1 400px;
+  text-align: left;
+}
+
+.grow-left h2,
+.grow-left p {
+  color: #fff;
+}
+
+.grow-left h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.grow-left p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.grow-right {
+  flex: 1 1 400px;
+}
+
+.grow-right img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+/* === Footer Top === */
+.footer-top {
+  background: #3861fb;
+  padding: 40px 20px;
+  border-radius: 12px 12px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-text h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-text p {
+  color: #e0e0e0;
+}
+
+.footer-subscribe {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-subscribe input {
+  padding: 10px;
+  border: none;
+  border-bottom: 2px solid #fff;
+  background: transparent;
+  color: white;
+}
+
+.footer-subscribe button {
+  background: white;
+  color: #3861fb;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* === Footer Bottom === */
+.footer-bottom {
+  background: #0b0f2f;
+  padding: 100px 20px;
+}
+
+.footer-links h4,
+.footer-payment h4 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.payment-icons img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.footer-social {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
